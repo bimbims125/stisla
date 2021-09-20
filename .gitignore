@@ -22,7 +22,6 @@
 .cache
 .DS_Store
 .idea
-.vscode
 .project
 .settings
 .tmproj
@@ -35,3 +34,4 @@ Thumbs.db
 # Komodo
 .komodotools
 *.komodoproject
+config.bat
